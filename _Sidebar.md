@@ -1,9 +1,9 @@
 ## Table of Contents  
-- [Introduction](#introduction)  
-- [Getting Started](#getting-started)  
+- [Project Overview](#project-overview)  
 - [Features](#features)  
+- [Target Audience](#target-audience)
+- [Installation Instructions](#installation-instructions)  
 - [Usage](#usage)  
-- [Project Structure](#project-structure)  
 - [Contributing](#contributing)  
 - [License](#license)  
 - [Contact](#contact)  
