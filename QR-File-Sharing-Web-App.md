@@ -50,8 +50,7 @@ This project is licensed under the MIT License. See the [LICENSE](https://github
 ## Contact
 For more information, contact me at [ahansardarvis@gmailcom](mailto:ahansardarvis@gmailcom).
 
-
-![app](https://github.com/user-attachments/assets/9ac4a2eb-04b9-439b-b2bc-62de6bf31335)
+![app](https://github.com/user-attachments/assets/136ff8c5-177c-4c63-8d35-5dbf9b8f8d70)
 
 
 
