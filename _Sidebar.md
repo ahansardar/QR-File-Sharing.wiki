@@ -8,3 +8,4 @@
 - [License](#license)  
 - [Contact](#contact)  
 - [UI](#ui)
+- [Icon](#icon)
